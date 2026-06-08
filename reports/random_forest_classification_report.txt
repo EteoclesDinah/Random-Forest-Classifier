@@ -1,0 +1,24 @@
+Random Forest Classifier
+Dataset: Breast Cancer Wisconsin Diagnostic
+
+Best Parameters: {'max_depth': 5, 'min_samples_leaf': 2, 'min_samples_split': 2, 'n_estimators': 100}
+Best Cross-Validation F1 Score: 0.9649
+
+Accuracy : 0.9649
+Precision: 0.9652
+Recall   : 0.9649
+F1 Score : 0.9647
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      benign       0.96      0.99      0.97        72
+   malignant       0.97      0.93      0.95        42
+
+    accuracy                           0.96       114
+   macro avg       0.97      0.96      0.96       114
+weighted avg       0.97      0.96      0.96       114
+
+Confusion Matrix:
+[[71  1]
+ [ 3 39]]

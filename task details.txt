@@ -1,0 +1,10 @@
+Task 1: Build a Random Forest Classifier
+
+Description: Implement a Random Forest model for classification on a complex dataset
+
+Objectives:
+
+Train a Random Forest model and tune hyperparameters (e.g., number of trees, max depth).
+Evaluate the model using cross-validation and classification metrics (precision, recall, F1-score).
+Perform feature importance analysis to identify the most important features in the dataset.
+Tools: Python, scikit-learn, pandas, matplotlib.
