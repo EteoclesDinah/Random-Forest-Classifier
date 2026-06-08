@@ -1,4 +1,4 @@
-Task 1: Build a Random Forest Classifier
+Task: Build a Random Forest Classifier
 
 Description: Implement a Random Forest model for classification on a complex dataset
 
